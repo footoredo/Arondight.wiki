@@ -1,9 +1,6 @@
 Welcome to the Arondight wiki!
 
 Members:
-
-mxh Newbie
-
 zzh International Grand Master
-
+mxh Newbie
 sez International Grand Master
