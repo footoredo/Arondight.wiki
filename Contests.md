@@ -3,7 +3,7 @@
 `2017-07-21`|[`ECNA 2015`](http://172.16.45.6/contests/1686/)|`4/7`|`Ø`|`O`|`Ø`|`O`|`O`|`O`|`O`|`Ø`|`O`
 `2017-07-22`|[`ECNA 2014`](http://172.16.45.6/contests/1687/)|`1/7`|`O`|`O`|`O`|`O`|`O`|`O`|`O`|`O`|`Ø`
 `2017-07-23`|[`2013 Multi-University Training Contest 9`](http://172.16.45.6/contests/1688/)|`2/7`|`O`|`O`|`Ø`|`O`|`O`|`O`|`Ø`|`Ø`|`O`|`O`
-`2017-07-25`|[`2012-2013 ACM-ICPC, NEERC, Moscow Subregional Contest`](http://172.16.45.6/contests/1689/)|`3/7`|`O`|`.`|`O`|`!`|`O`|`O`|`O`|`Ø`|`O`|`O`|`O`|
+`2017-07-25`|[`2012-2013 ACM-ICPC, NEERC, Moscow Subregional Contest`](http://172.16.45.6/contests/1689/)|`3/7`|`O`|`.`|`O`|`Ø`|`O`|`O`|`O`|`Ø`|`O`|`O`|`O`|
 `2017-07-26`|[`Changchun Online 2015`](http://172.16.45.6/contests/1690/)|`2/7`|`O`|`O`|`Ø`|`.`|`O`|`O`|`O`|`O`|`O`|`O`|`Ø`|`O`|`O`|
 `2017-07-27`|[`SWERC 2013`](http://172.16.45.6/contests/1691/)|`4/7`|`!`|`O`|`O`|`O`|`O`|`O`|`O`|`O`|`O`|`Ø`|
 
